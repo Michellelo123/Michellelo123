@@ -23,7 +23,7 @@ I enjoy creating modern web applications and continuously learning new technolog
 - HTML  
 - CSS  
 - JavaScript  
-- React  
+- React
 - Responsive Design  
 
 ### Backend
@@ -41,7 +41,8 @@ I enjoy creating modern web applications and continuously learning new technolog
 ---
 ## 📚 Currently Learning
 
-- Full stack deployment
+- Typescript
+- Next.js
 
 
 
